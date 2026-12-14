@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sourire-concept-bir-el-djir-oran.pages.dev/sitemap.xml

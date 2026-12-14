@@ -1,0 +1,307 @@
+{
+  "site": {
+    "name": "Sourire Concept",
+    "legalName": "Sourire Concept",
+    "type": "Cabinet dentaire",
+    "city": "Bir El Djir, Oran",
+    "country": "Algérie",
+    "logo": "images/client/profile.jpg",
+    "url": "https://sourire-concept-bir-el-djir-oran.pages.dev",
+    "defaultLang": "fr",
+    "langs": ["fr", "ar"]
+  },
+  "meta": {
+    "title": {
+      "fr": "Sourire Concept | Dentiste à Bir El Djir, Oran",
+      "ar": "سوغور كونسبت | طبيب أسنان في بئر الجير، وهران"
+    },
+    "description": {
+      "fr": "Cabinet dentaire à Bir El Djir, Oran. Soins, blanchiment, couronnes, implants, orthodontie et prothèses. Prenez rendez-vous au 0540 28 58 79.",
+      "ar": "عيادة أسنان في بئر الجير، وهران. علاجات، تبييض، تيجان، زراعة، تقويم وتركيبات. احجز موعدك على 0540 28 58 79."
+    }
+  },
+  "ui": {
+    "menu": { "fr": "Menu", "ar": "القائمة" },
+    "close": { "fr": "Fermer", "ar": "إغلاق" },
+    "book": { "fr": "Prendre rendez-vous", "ar": "احجز موعدك" },
+    "bookShort": { "fr": "Rendez-vous", "ar": "موعد" },
+    "call": { "fr": "Appeler", "ar": "اتصل" },
+    "whatsapp": { "fr": "WhatsApp", "ar": "واتساب" },
+    "directions": { "fr": "Itinéraire", "ar": "الاتجاهات" },
+    "seeAll": { "fr": "Voir tous les soins", "ar": "كل الخدمات" },
+    "openNow": { "fr": "Ouvert maintenant", "ar": "مفتوح الآن" },
+    "closedNow": { "fr": "Fermé actuellement", "ar": "مغلق حالياً" },
+    "closed": { "fr": "Fermé", "ar": "مغلق" },
+    "today": { "fr": "Aujourd'hui", "ar": "اليوم" },
+    "sendWhatsapp": { "fr": "Envoyer sur WhatsApp", "ar": "أرسل عبر واتساب" },
+    "formNote": {
+      "fr": "Votre demande s'ouvre dans WhatsApp, prête à envoyer. Aucun paiement en ligne.",
+      "ar": "سيُفتح طلبك في واتساب جاهزاً للإرسال. لا يوجد دفع إلكتروني."
+    },
+    "langLabel": { "fr": "العربية", "ar": "Français" }
+  },
+  "nav": [
+    { "href": "#soins", "label": { "fr": "Nos soins", "ar": "خدماتنا" } },
+    { "href": "#cabinet", "label": { "fr": "Le cabinet", "ar": "العيادة" } },
+    { "href": "#galerie", "label": { "fr": "Galerie", "ar": "الصور" } },
+    { "href": "#horaires", "label": { "fr": "Horaires", "ar": "المواعيد" } },
+    { "href": "#contact", "label": { "fr": "Contact", "ar": "اتصل بنا" } }
+  ],
+  "hero": {
+    "eyebrow": { "fr": "Cabinet dentaire · Bir El Djir, Oran", "ar": "عيادة أسنان · بئر الجير، وهران" },
+    "title": {
+      "fr": "Un sourire sain, une prise en charge qui vous ressemble.",
+      "ar": "ابتسامة صحية وعناية تفهم احتياجاتك."
+    },
+    "text": {
+      "fr": "Soins de caries, blanchiment, couronnes, implants et orthodontie au cœur de Bir El Djir. Un cabinet équipé, des explications claires et des rendez-vous sans attente inutile.",
+      "ar": "علاج التسوس، التبييض، التيجان، الزراعة وتقويم الأسنان في قلب بئر الجير. عيادة مجهزة، شرح واضح، ومواعيد دون انتظار طويل."
+    },
+    "primary": { "fr": "Réserver un créneau", "ar": "احجز موعداً" },
+    "secondary": { "fr": "Découvrir les soins", "ar": "تعرّف على الخدمات" },
+    "image": "images/stock/clinic-interior.jpg",
+    "imageAlt": {
+      "fr": "Salle de soins dentaires lumineuse et équipée",
+      "ar": "غرفة علاج أسنان مجهزة ومضيئة"
+    },
+    "badges": [
+      { "value": "4,0/5", "label": { "fr": "Note Google", "ar": "تقييم جوجل" } },
+      { "value": "8", "label": { "fr": "Soins proposés", "ar": "خدمات متوفرة" } },
+      { "value": "6j/7", "label": { "fr": "Ouvert du samedi au jeudi", "ar": "مفتوح من السبت إلى الخميس" } }
+    ],
+    "note": {
+      "fr": "Nouveau : réponse rapide sur WhatsApp pendant les horaires d'ouverture.",
+      "ar": "جديد: رد سريع عبر واتساب خلال أوقات العمل."
+    }
+  },
+  "strip": [
+    { "icon": "shield", "title": { "fr": "Hygiène rigoureuse", "ar": "نظافة صارمة" }, "text": { "fr": "Protocoles de stérilisation à chaque patient.", "ar": "بروتوكولات تعقيم لكل مريض." } },
+    { "icon": "wallet", "title": { "fr": "Devis avant soin", "ar": "تقدير قبل العلاج" }, "text": { "fr": "Un plan de traitement clair, sans surprise.", "ar": "خطة علاج واضحة دون مفاجآت." } },
+    { "icon": "clock", "title": { "fr": "Horaires étendus", "ar": "مواعيد مرنة" }, "text": { "fr": "Jusqu'à 20h le mercredi et le dimanche.", "ar": "حتى الثامنة مساءً الأربعاء والأحد." } },
+    { "icon": "pin", "title": { "fr": "Accès facile", "ar": "وصول سهل" }, "text": { "fr": "Résidence Arcoprim, Hai El Yasmine 2.", "ar": "إقامة أركوپريم، حي الياسمين 2." } }
+  ],
+  "servicesSection": {
+    "eyebrow": { "fr": "Nos soins", "ar": "خدماتنا" },
+    "title": { "fr": "Tout ce dont votre sourire a besoin, au même endroit.", "ar": "كل ما يحتاجه فمك في مكان واحد." },
+    "text": {
+      "fr": "Du contrôle de routine aux traitements esthétiques, chaque soin est expliqué avant d'être réalisé. Vous choisissez en connaissance de cause.",
+      "ar": "من الفحص الدوري إلى العلاجات التجميلية، نشرح كل خطوة قبل تنفيذها لتختار بوعي واطمئنان."
+    }
+  },
+  "services": [
+    {
+      "id": "soins-caries",
+      "icon": "tooth",
+      "title": { "fr": "Soins de caries", "ar": "علاج التسوس" },
+      "text": { "fr": "Détection précoce et obturations discrètes pour stopper la douleur et préserver la dent naturelle.", "ar": "كشف مبكر وحشوات غير ملحوظة لإيقاف الألم والحفاظ على السن الطبيعي." },
+      "tag": { "fr": "Le plus demandé", "ar": "الأكثر طلباً" }
+    },
+    {
+      "id": "detartrage",
+      "icon": "sparkle",
+      "title": { "fr": "Détartrage", "ar": "إزالة الجير" },
+      "text": { "fr": "Nettoyage professionnel du tartre et des taches pour des gencives plus saines et une haleine fraîche.", "ar": "تنظيف احترافي للجير والتصبغات لثة أكثر صحة ونفس منعش." }
+    },
+    {
+      "id": "blanchiment",
+      "icon": "shine",
+      "title": { "fr": "Blanchiment dentaire", "ar": "تبييض الأسنان" },
+      "text": { "fr": "Éclaircissement progressif et contrôlé, adapté à la sensibilité de vos dents.", "ar": "تبييض تدريجي ومراقب يناسب حساسية أسنانك." }
+    },
+    {
+      "id": "couronne",
+      "icon": "crown",
+      "title": { "fr": "Couronnes", "ar": "التيجان" },
+      "text": { "fr": "Restauration des dents très abîmées avec une forme et une teinte proches de l'original.", "ar": "ترميم الأسنان المتضررة بشكل ولون قريبين من الطبيعي." }
+    },
+    {
+      "id": "appareil",
+      "icon": "align",
+      "title": { "fr": "Appareil dentaire", "ar": "تقويم الأسنان" },
+      "text": { "fr": "Alignement des dents chez l'enfant et l'adulte, avec un suivi régulier et des ajustements précis.", "ar": "تقويم الأسنان للأطفال والبالغين مع متابعة منتظمة وتعديلات دقيقة." },
+      "tag": { "fr": "Enfants & adultes", "ar": "أطفال وبالغون" }
+    },
+    {
+      "id": "implant",
+      "icon": "implant",
+      "title": { "fr": "Implant dentaire", "ar": "زراعة الأسنان" },
+      "text": { "fr": "Remplacement d'une dent manquante par une solution fixe, étudiée sur mesure.", "ar": "تعويض السن المفقود بحل ثابت مصمم خصيصاً لك." }
+    },
+    {
+      "id": "prothese",
+      "icon": "denture",
+      "title": { "fr": "Prothèses dentaires", "ar": "التركيبات السنية" },
+      "text": { "fr": "Prothèses fixes ou amovibles pour retrouver confort, mastication et confiance.", "ar": "تركيبات ثابتة أو متحركة لاستعادة الراحة والمضغ والثقة." }
+    },
+    {
+      "id": "extraction",
+      "icon": "extract",
+      "title": { "fr": "Extraction dentaire", "ar": "قلع الأسنان" },
+      "text": { "fr": "Extractions réalisées avec anesthésie locale et consignes claires pour une récupération sereine.", "ar": "خلع يتم تحت تخدير موضعي مع إرشادات واضحة لنقاهة مريحة." }
+    }
+  ],
+  "about": {
+    "eyebrow": { "fr": "Le cabinet", "ar": "العيادة" },
+    "title": { "fr": "Une équipe de proximité, à l'écoute de votre quotidien.", "ar": "فريق قريب منك، يهتم بتفاصيل يومك." },
+    "text": {
+      "fr": "Installé à la Résidence Arcoprim el Mordjane, le cabinet Sourire Concept reçoit les familles de Bir El Djir et d'Oran dans un cadre calme et lumineux. Notre priorité : comprendre votre gêne, expliquer simplement les options et avancer à votre rythme.",
+      "ar": "تقع عيادة سوغور كونسبت في إقامة أركوپريم المرجان، وتستقبل عائلات بئر الجير ووهران في إطار هادئ ومضيء. أولويتنا فهم انشغالك، شرح الخيارات ببساطة، والتقدم بالوتيرة التي تناسبك."
+    },
+    "image": "images/stock/dentist-tools.jpg",
+    "imageAlt": {
+      "fr": "Praticien expliquant une radiographie dentaire à une patiente",
+      "ar": "طبيب يشرح صورة أشعة أسنان لمريضة"
+    },
+    "points": [
+      { "title": { "fr": "Des explications avant tout", "ar": "الشرح قبل كل شيء" }, "text": { "fr": "Diagnostic, options et étapes expliqués sans jargon.", "ar": "التشخيص والخيارات والخطوات بشرح مبسط دون مصطلحات معقدة." } },
+      { "title": { "fr": "Un cadre accessible", "ar": "مكان يسهل الوصول إليه" }, "text": { "fr": "Accès PMR, parking et salle d'attente confortable.", "ar": "ولوج لذوي الاحتياجات، موقف سيارات وقاعة انتظار مريحة." } },
+      { "title": { "fr": "Le suivi dans la durée", "ar": "متابعة على المدى الطويل" }, "text": { "fr": "Un dossier simple pour suivre l'évolution de votre traitement.", "ar": "ملف بسيط لمتابعة تطور علاجك." } }
+    ],
+    "quote": {
+      "fr": "Un soin réussi commence par une consultation où l'on ose poser toutes ses questions.",
+      "ar": "العلاج الناجح يبدأ باستشارة تستطيع فيها طرح كل أسئلتك بثقة."
+    }
+  },
+  "gallerySection": {
+    "eyebrow": { "fr": "Galerie", "ar": "الصور" },
+    "title": { "fr": "Le cabinet en images", "ar": "العيادة بالصور" },
+    "text": {
+      "fr": "Photos de soins partagées par le cabinet, complétées par des visuels d'ambiance. Les nouvelles photos du cabinet seront ajoutées prochainement.",
+      "ar": "صور علاجية شاركتها العيادة، مع صور توضيحية إضافية. ستُضاف صور جديدة للعيادة قريباً."
+    }
+  },
+  "gallery": [
+    {
+      "src": "images/client/listing-photo-1.jpg",
+      "tag": "REAL",
+      "alt": { "fr": "Séance de blanchiment dentaire avec protection gingivale", "ar": "جلسة تبييض أسنان مع حماية اللثة" },
+      "caption": { "fr": "Blanchiment au fauteuil", "ar": "تبييض في العيادة" }
+    },
+    {
+      "src": "images/client/listing-photo-2.jpg",
+      "tag": "REAL",
+      "alt": { "fr": "Résultats de blanchiment partagés par le cabinet", "ar": "نتائج تبييض شاركتها العيادة" },
+      "caption": { "fr": "Avant / après", "ar": "قبل / بعد" }
+    },
+    {
+      "src": "images/stock/clinic-interior.jpg",
+      "tag": "GENERIC_STOCK",
+      "alt": { "fr": "Salle de soins lumineuse avec fauteuil dentaire", "ar": "غرفة علاج مضيئة مع كرسي أسنان" },
+      "caption": { "fr": "Espace de soins", "ar": "فضاء العلاج" }
+    },
+    {
+      "src": "images/stock/dental-chair.jpg",
+      "tag": "GENERIC_STOCK",
+      "alt": { "fr": "Mise en place d'une gouttière transparente", "ar": "تركيب قالب شفاف" },
+      "caption": { "fr": "Orthodontie", "ar": "تقويم الأسنان" }
+    },
+    {
+      "src": "images/stock/smile-closeup.jpg",
+      "tag": "GENERIC_STOCK",
+      "alt": { "fr": "Analyse d'une radiographie panoramique", "ar": "تحليل صورة أشعة بانورامية" },
+      "caption": { "fr": "Diagnostic", "ar": "التشخيص" }
+    },
+    {
+      "src": "images/stock/dentist-tools.jpg",
+      "tag": "GENERIC_STOCK",
+      "alt": { "fr": "Consultation et explication du plan de traitement", "ar": "استشارة وشرح خطة العلاج" },
+      "caption": { "fr": "Consultation", "ar": "الاستشارة" }
+    }
+  ],
+  "booking": {
+    "eyebrow": { "fr": "Rendez-vous", "ar": "الموعد" },
+    "title": { "fr": "Choisissez votre créneau, on confirme par WhatsApp.", "ar": "اختر موعدك، ونؤكد عبر واتساب." },
+    "text": {
+      "fr": "Remplissez ce formulaire : votre demande part directement sur le WhatsApp du cabinet, avec le soin souhaité et vos disponibilités. Réponse pendant les heures d'ouverture.",
+      "ar": "املأ هذا النموذج: يُرسل طلبك مباشرة إلى واتساب العيادة مع الخدمة المطلوبة وأوقات توفرك. الرد خلال أوقات العمل."
+    },
+    "fields": {
+      "name": { "fr": "Nom et prénom", "ar": "الاسم واللقب" },
+      "phone": { "fr": "Téléphone", "ar": "رقم الهاتف" },
+      "service": { "fr": "Soin souhaité", "ar": "الخدمة المطلوبة" },
+      "date": { "fr": "Date souhaitée", "ar": "التاريخ المطلوب" },
+      "message": { "fr": "Précisez votre besoin (optionnel)", "ar": "اشرح احتياجك (اختياري)" },
+      "submit": { "fr": "Envoyer ma demande sur WhatsApp", "ar": "أرسل طلبي عبر واتساب" }
+    },
+    "success": {
+      "fr": "WhatsApp s'ouvre avec votre message. Appuyez sur envoyer pour finaliser.",
+      "ar": "يُفتح واتساب برسالتك. اضغط إرسال لإتمام الطلب."
+    },
+    "error": {
+      "fr": "Merci de remplir votre nom et votre numéro de téléphone.",
+      "ar": "يرجى إدخال الاسم ورقم الهاتف."
+    }
+  },
+  "hoursSection": {
+    "eyebrow": { "fr": "Horaires", "ar": "أوقات العمل" },
+    "title": { "fr": "Quand nous rendre visite", "ar": "متى تزورنا" },
+    "note": {
+      "fr": "Les horaires peuvent changer les jours fériés. Un appel rapide suffit pour confirmer.",
+      "ar": "قد تتغير المواعيد في الأيام الرسمية. مكالمة سريعة تكفي للتأكد."
+    }
+  },
+  "hours": [
+    { "day": { "fr": "Dimanche", "ar": "الأحد" }, "open": "08:30", "close": "20:00" },
+    { "day": { "fr": "Lundi", "ar": "الإثنين" }, "open": "08:30", "close": "17:00" },
+    { "day": { "fr": "Mardi", "ar": "الثلاثاء" }, "open": "08:30", "close": "17:00" },
+    { "day": { "fr": "Mercredi", "ar": "الأربعاء" }, "open": "08:30", "close": "20:00" },
+    { "day": { "fr": "Jeudi", "ar": "الخميس" }, "open": "08:30", "close": "17:00" },
+    { "day": { "fr": "Vendredi", "ar": "الجمعة" }, "open": null, "close": null },
+    { "day": { "fr": "Samedi", "ar": "السبت" }, "open": "08:30", "close": "17:00" }
+  ],
+  "contact": {
+    "eyebrow": { "fr": "Contact", "ar": "اتصل بنا" },
+    "title": { "fr": "Nous trouver à Bir El Djir", "ar": "تجدنا في بئر الجير" },
+    "address": {
+      "fr": "Résidence Arcoprim el Mordjane, CEM Hai El Yasmine 2, Bir El Djir 31000, Oran",
+      "ar": "إقامة أركوپريم المرجان، بجوار ابتدائية حي الياسمين 2، بئر الجير 31000، وهران"
+    },
+    "phones": [
+      { "label": "0540 28 58 79", "href": "tel:+213540285879" },
+      { "label": "0542 15 44 65", "href": "tel:+213542154465" }
+    ],
+    "whatsapp": "213542154465",
+    "whatsappDisplay": "0542 15 44 65",
+    "mapsUrl": "https://www.google.com/maps/place/SOURIRE+CONCEPT/data=!4m7!3m6!1s0xd7e62beda50a941:0xb5f86e88f683e1d1!8m2!3d35.7017563!4d-0.5581802!16s%2Fg%2F11gdknyrbr",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=35.7017563,-0.5581802",
+    "facebook": "https://www.facebook.com/sourire.concept.algerie/",
+    "plusCode": "PFR6+F5G Bir El Djir",
+    "landmark": {
+      "fr": "À deux pas du CEM Hai El Yasmine 2, rez-de-chaussée de la Résidence Arcoprim.",
+      "ar": "على بعد خطوات من متوسطة حي الياسمين 2، الطابق الأرضي لإقامة أركوپريم."
+    },
+    "mapEmbed": "https://www.google.com/maps?q=35.7017563,-0.5581802&hl=fr&z=16&output=embed"
+  },
+  "faq": [
+    {
+      "q": { "fr": "Comment prendre rendez-vous ?", "ar": "كيف أحجز موعداً؟" },
+      "a": { "fr": "Par téléphone au 0540 28 58 79, par WhatsApp, ou via le formulaire du site qui prépare votre message.", "ar": "عبر الهاتف 0540 28 58 79، أو واتساب، أو عبر نموذج الموقع الذي يجهز رسالتك." }
+    },
+    {
+      "q": { "fr": "Faut-il venir avec des radios ?", "ar": "هل يجب إحضار صور الأشعة؟" },
+      "a": { "fr": "Si vous en avez de récentes, apportez-les. Sinon, un examen sur place permet de décider de la suite.", "ar": "إن كانت لديك صور حديثة فأحضرها. وإلا فسيحدد الفحص في العيادة الخطوات التالية." }
+    },
+    {
+      "q": { "fr": "Le blanchiment convient-il à tout le monde ?", "ar": "هل التبييض مناسب للجميع؟" },
+      "a": { "fr": "Pas toujours : sensibilité, caries ou gencives irritées doivent être évaluées avant. Un contrôle préalable est systématique.", "ar": "ليس دائماً: يجب تقييم الحساسية والتسوس والتهاب اللثة قبل التبييض. الفحص المسبق ضروري." }
+    },
+    {
+      "q": { "fr": "Quels moyens de paiement acceptez-vous ?", "ar": "ما وسائل الدفع المتوفرة؟" },
+      "a": { "fr": "Espèces et paiement mobile. Le devis est remis avant le début du traitement.", "ar": "نقداً والدفع عبر الهاتف. يُسلّم تقدير التكلفة قبل بدء العلاج." }
+    }
+  ],
+  "cta": {
+    "title": { "fr": "Un doute sur une dent ? N'attendez pas qu'il devienne une urgence.", "ar": "هل لديك شك في سن؟ لا تنتظر حتى يصبح حالة طارئة." },
+    "text": { "fr": "Un contrôle de 15 minutes suffit souvent à éviter des soins plus lourds. Appelez le cabinet ou écrivez sur WhatsApp.", "ar": "فحص من 15 دقيقة يكفي غالباً لتجنب علاجات أثقل. اتصل بالعيادة أو اكتب على واتساب." }
+  },
+  "footer": {
+    "tagline": {
+      "fr": "Cabinet dentaire à Bir El Djir, Oran. Soins généraux, esthétique et prothèses dans un cadre accessible.",
+      "ar": "عيادة أسنان في بئر الجير، وهران. علاجات عامة وتجميل وتركيبات في مكان يسهل الوصول إليه."
+    },
+    "legal": {
+      "fr": "© 2026 Sourire Concept. Site de présentation du cabinet. Les informations médicales ne remplacent pas une consultation.",
+      "ar": "© 2026 سوغور كونسبت. موقع تعريفي بالعيادة. المعلومات الطبية لا تعوض الاستشارة."
+    }
+  }
+}
